@@ -2,6 +2,7 @@
 
 # System Architecture
 
+[[images/BUGV Software Schematic.png]]
 
 # System Setup
 
