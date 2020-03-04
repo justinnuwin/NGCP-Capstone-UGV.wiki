@@ -5,7 +5,7 @@ The Raspberry Pi Model B and Jetson Nano GPIO pins appear to be identical. It ca
 
 [[images/Nano_gpio-pinout.png]]
 
-__Figure 1: Jetson Nano GPIO Pinout Diagram
+_Figure 1: Jetson Nano GPIO Pinout Diagram_
 
 ## Using Python Code in ROS
 
