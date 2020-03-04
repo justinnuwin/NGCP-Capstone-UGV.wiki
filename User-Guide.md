@@ -29,5 +29,10 @@ $ cd ros
 $ rosdep install --from-paths src --ignore-src -r -y
 $ catkin build
 ```
+### Launching the System
+
+```
+$ roslaunch 
+```
 
 ## Porting Raspberry Pi
