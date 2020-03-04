@@ -2,6 +2,7 @@
 
 # System Architecture
 
+[[images/SoftwareSchematic.png]]
 
 # System Setup
 
