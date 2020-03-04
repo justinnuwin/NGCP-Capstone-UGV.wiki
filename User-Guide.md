@@ -32,7 +32,7 @@ $ catkin build
 ### Launching the System
 
 ```
-$ roslaunch 
+$ roslaunch bugv bugv_start.launch
 ```
 
 ## Porting Raspberry Pi
