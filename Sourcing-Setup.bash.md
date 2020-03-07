@@ -1,0 +1,1 @@
+See the following link for having your terminal automatically source Setup.bash every time: https://answers.ros.org/question/206876/how-often-do-i-need-to-source-setupbash/
