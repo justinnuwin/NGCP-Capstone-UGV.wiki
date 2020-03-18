@@ -23,5 +23,5 @@ _**Note: Some ROS packages and nodes require a ROS core to run. If you're packag
 
 You don't need to always run Python nodes using rosrun. If you are in the same directory of the executable you can use
 
-./patrolling.py
+python ./patrolling.py
 just like any other Python script. rosrun makes it very convenient to run your nodes from any directory (as long as you have your environment variables set properly), but it is not absolutely necessary (for Python).
